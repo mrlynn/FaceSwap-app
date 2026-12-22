@@ -76,7 +76,8 @@
     <!-- Models -->
     <h2 id="models">Models</h2>
     <p>Swapping and touch-ups run on Core ML models that aren’t inside the app. Their upstream licences allow only non-commercial research and personal use (see <a href="#privacy">Privacy and licences</a>), so <strong>they aren’t part of the public download and can’t be shared openly</strong>. Without them, Blur, Pixelate, Blackout, lighting, backgrounds and every call tool still work, and Swap falls back to Blur.</p>
-    <p>If you’ve been given access to the model files, the app adds them like this:</p>
+    <div class="note"><p><strong>The models aren’t publicly available.</strong> Access isn’t given out on request, because their licences limit how they can be shared.</p></div>
+    <p>For people who already have access, the app adds them like this:</p>
     <div class="table-wrap"><table>
       <thead><tr><th>Feature</th><th>Enables</th><th>Download</th></tr></thead>
       <tbody>
@@ -88,7 +89,7 @@
     </table></div>
     <ol class="steps">
       <li>On first launch, the <strong>Set up FaceSwap</strong> window lists the features with their sizes and terms. You can open it again later from <em>Settings › Models</em> or <em>••• › Install Models…</em>.</li>
-      <li>Click <strong>Download</strong> beside each feature you want. Your browser fetches that feature’s files. This needs a GitHub account that has been given access; otherwise the page shows “Page not found”.</li>
+      <li>Click <strong>Download</strong> beside each feature you want. Your browser fetches that feature’s files. This only works with a GitHub account that already has access; any other account sees “Page not found”.</li>
       <li>FaceSwap notices the files when they reach your Downloads folder. It checks each one against its expected size and hash, compiles it for your Mac, and turns the feature on without a restart.</li>
     </ol>
     <p>If the files are somewhere else, for example on a drive or fetched by hand from the release page, click <strong>Files Are Somewhere Else…</strong> and choose their folder. Picking Swap, or opening a panel whose models are missing, offers the same list. A model shared by two features is downloaded only once.</p>
